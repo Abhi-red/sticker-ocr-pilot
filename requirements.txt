@@ -1,0 +1,12 @@
+# Consolidated from the pip-install lines previously scattered across each
+# script's docstring, plus the Dockerfile. Unpinned, matching how the
+# project has been run so far -- pin versions before treating this as a
+# production deployment rather than a pilot.
+
+google-api-python-client   # drive_poll.py -- Drive API client
+google-auth                # drive_poll.py -- service account credentials
+boto3                      # all pipeline scripts -- S3, Secrets Manager
+opencv-python-headless     # preprocess.py, claude_sticker_reader.py -- image decode/crop
+numpy                      # preprocess.py, claude_sticker_reader.py
+anthropic                  # claude_sticker_reader.py -- Claude vision calls
+openpyxl                   # claude_sticker_reader.py -- results_claude.xlsx export

@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Glob",
+      "Grep",
+      "Bash(aws s3 ls *)",
+      "PowerShell(aws s3 ls *)",
+      "Bash(aws s3 cp s3://*)",
+      "PowerShell(aws s3 cp s3://*)",
+      "Bash(aws s3 sync s3://*)",
+      "PowerShell(aws s3 sync s3://*)",
+      "Bash(aws sts get-caller-identity*)",
+      "PowerShell(aws sts get-caller-identity*)",
+      "Bash(python claude_sticker_reader.py*)",
+      "PowerShell(python claude_sticker_reader.py*)",
+      "Bash(pip install *)",
+      "PowerShell(pip install *)",
+      "Bash(python -m pip install *)",
+      "PowerShell(python -m pip install *)"
+    ],
+    "deny": [
+      "Read(./service_account_key.json)",
+      "Bash(aws s3 rm *)",
+      "PowerShell(aws s3 rm *)",
+      "Bash(aws s3api delete-*)",
+      "PowerShell(aws s3api delete-*)",
+      "Bash(aws s3 rb *)",
+      "PowerShell(aws s3 rb *)"
+    ]
+  }
+}

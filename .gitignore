@@ -1,0 +1,35 @@
+# --- Credentials -- never commit these ---
+service_account_key.json
+*.pem
+.env
+
+# --- Local de-dup ledgers (legacy; state now lives in S3, see s3_ledger.py) ---
+seen_ids.json
+seen_idss.json
+processed_seen.json
+claude_read_ids.json
+textract_read_ids.json
+
+# --- Local result exports (legacy; results now live in S3, see s3_results.py) ---
+results_claude.csv
+results_claude.xlsx
+results_Drone-Project.xlsx
+results_*.csv
+results_*.xlsx
+
+# --- Local Claude Code config ---
+.claude/settings.local.json
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# --- OS / editor cruft ---
+.DS_Store
+Thumbs.db
